@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>5. Formular de Contact</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #eef2f5; margin: 0; display: flex; min-height: 100vh; }
+        #sidebar { width: 220px; background: #1e293b; color: white; padding: 20px; flex-shrink: 0; }
+        #sidebar h3 { margin-top: 0; color: #38bdf8; border-bottom: 1px solid #334155; padding-bottom: 10px; }
+        #sidebar p { margin: 8px 0; }
+        #sidebar a { color: #cbd5e1; text-decoration: none; display: block; padding: 6px 10px; border-radius: 4px; }
+        #sidebar a:hover { background: #334155; color: white; }
+
+        .continut { flex: 1; padding: 40px; }
+        form { background: white; max-width: 400px; margin: 0 auto; padding: 25px; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+        input[type="text"], input[type="email"], textarea { width: 100%; padding: 10px; margin: 8px 0 16px 0; border: 2px solid #ccc; border-radius: 4px; box-sizing: border-box; outline: none; }
+        input:focus, textarea:focus { border-color: #3498db; background-color: #f0f8ff; }
+        input:valid:not(:placeholder-shown), textarea:valid:not(:placeholder-shown) { border-color: #2ecc71; }
+        input:invalid:not(:placeholder-shown) { border-color: #e74c3c; }
+        button { width: 100%; padding: 12px; background-color: #3498db; color: white; border: none; border-radius: 4px; cursor: pointer; font-size: 16px; }
+        button:hover { background-color: #2980b9; }
+    </style>
+</head>
+<body>
+    <div id="sidebar">
+        <h3>Navigare Curs</h3>
+        <p><a href="sarcina1.html">1. Pagina personală</a></p>
+        <p><a href="sarcina2.html">2. Structură semantică</a></p>
+        <p><a href="sarcina3.html">3. Listă produse</a></p>
+        <p><a href="sarcina4.html">4. Tabel stilizat</a></p>
+        <p><a href="sarcina5.html">5. Formular contact</a></p>
+        <p><a href="sarcina6.html">6. Articol tipografic</a></p>
+        <p><a href="sarcina7.html">7. Galerie Grid</a></p>
+        <p><a href="sarcina8.html">8. Meniu interactiv</a></p>
+        <p><a href="sarcina9.html">9. Pagină responsive</a></p>
+        <p><a href="index.html">10. Proiect Final</a></p>
+    </div>
+
+    <div class="continut">
+        <form>
+            <h2>Contactează-ne</h2>
+            <input type="text" placeholder="Numele tău complet" required>
+            <input type="email" placeholder="Adresa ta de email" required>
+            <textarea rows="4" placeholder="Scrie mesajul tău aici..." required></textarea>
+            <button type="submit">Trimite Mesajul</button>
+        </form>
+    </div>
+</body>
+</html>
