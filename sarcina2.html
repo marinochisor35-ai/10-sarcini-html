@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>2. Structură Semantică</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; margin: 0; display: flex; min-height: 100vh; }
+        #sidebar { width: 220px; background: #1e293b; color: white; padding: 20px; flex-shrink: 0; }
+        #sidebar h3 { margin-top: 0; color: #38bdf8; border-bottom: 1px solid #334155; padding-bottom: 10px; }
+        #sidebar p { margin: 8px 0; }
+        #sidebar a { color: #cbd5e1; text-decoration: none; display: block; padding: 6px 10px; border-radius: 4px; }
+        #sidebar a:hover { background: #334155; color: white; }
+
+        .pagina { flex: 1; display: flex; flex-direction: column; }
+        header { background-color: #2c3e50; color: white; padding: 20px; text-align: center; }
+        nav { background-color: #34495e; padding: 10px; text-align: center; }
+        nav a { color: white; text-decoration: none; padding: 10px 20px; display: inline-block; }
+        nav a:hover { background-color: #1abc9c; border-radius: 4px; }
+        main { flex: 1; padding: 20px; background-color: #ecf0f1; }
+        section { background-color: white; padding: 20px; border-radius: 8px; max-width: 800px; margin: 0 auto; }
+        article { border-left: 4px solid #1abc9c; padding-left: 15px; margin-top: 15px; }
+        footer { background-color: #2c3e50; color: #bdc3c7; text-align: center; padding: 15px; }
+    </style>
+</head>
+<body>
+    <div id="sidebar">
+        <h3>Navigare Curs</h3>
+        <p><a href="sarcina1.html">1. Pagina personală</a></p>
+        <p><a href="sarcina2.html">2. Structură semantică</a></p>
+        <p><a href="sarcina3.html">3. Listă produse</a></p>
+        <p><a href="sarcina4.html">4. Tabel stilizat</a></p>
+        <p><a href="sarcina5.html">5. Formular contact</a></p>
+        <p><a href="sarcina6.html">6. Articol tipografic</a></p>
+        <p><a href="sarcina7.html">7. Galerie Grid</a></p>
+        <p><a href="sarcina8.html">8. Meniu interactiv</a></p>
+        <p><a href="sarcina9.html">9. Pagină responsive</a></p>
+        <p><a href="index.html">10. Proiect Final</a></p>
+    </div>
+
+    <div class="pagina">
+        <header><h1>Blogul Tehnologic</h1></header>
+        <nav>
+            <a href="#">Acasă</a>
+            <a href="#">Articole</a>
+            <a href="#">Despre</a>
+            <a href="#">Contact</a>
+        </nav>
+        <main>
+            <section>
+                <h2>Ultimele Noutăți</h2>
+                <article>
+                    <h3>Importanța HTML-ului Semantic</h3>
+                    <p>Etichetele semantice ajută motoarele de căutare și cititoarele de ecran să înțeleagă structura paginii.</p>
+                </article>
+            </section>
+        </main>
+        <footer><p>&copy; 2026 Blogul Tehnologic. Toate drepturile rezervate.</p></footer>
+    </div>
+</body>
+</html>

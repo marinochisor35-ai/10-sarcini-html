@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>7. Galerie Grid</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; background: #1a1a1a; color: white; display: flex; min-height: 100vh; }
+        #sidebar { width: 220px; background: #0f172a; color: white; padding: 20px; flex-shrink: 0; }
+        #sidebar h3 { margin-top: 0; color: #38bdf8; border-bottom: 1px solid #334155; padding-bottom: 10px; }
+        #sidebar p { margin: 8px 0; }
+        #sidebar a { color: #cbd5e1; text-decoration: none; display: block; padding: 6px 10px; border-radius: 4px; }
+        #sidebar a:hover { background: #334155; color: white; }
+
+        .continut { flex: 1; padding: 30px; }
+        .galerie { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; max-width: 1000px; margin: 0 auto; }
+        .galerie img { width: 100%; height: 180px; object-fit: cover; border-radius: 8px; transition: transform 0.3s ease; }
+        img[alt*="natură"] { border: 4px solid #2ecc71; }
+        img[alt*="oraș"] { border: 4px solid #3498db; }
+        .galerie img:hover { transform: scale(1.05); }
+    </style>
+</head>
+<body>
+    <div id="sidebar">
+        <h3>Navigare Curs</h3>
+        <p><a href="sarcina1.html">1. Pagina personală</a></p>
+        <p><a href="sarcina2.html">2. Structură semantică</a></p>
+        <p><a href="sarcina3.html">3. Listă produse</a></p>
+        <p><a href="sarcina4.html">4. Tabel stilizat</a></p>
+        <p><a href="sarcina5.html">5. Formular contact</a></p>
+        <p><a href="sarcina6.html">6. Articol tipografic</a></p>
+        <p><a href="sarcina7.html">7. Galerie Grid</a></p>
+        <p><a href="sarcina8.html">8. Meniu interactiv</a></p>
+        <p><a href="sarcina9.html">9. Pagină responsive</a></p>
+        <p><a href="index.html">10. Proiect Final</a></p>
+    </div>
+
+    <div class="continut">
+        <h2 style="text-align:center;">Galerie (Verde = Natură, Albastru = Oraș)</h2>
+        <div class="galerie">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHkbREjTEGUK66UUtKC0CqWGHKWoi9H77pnEao7XIgx8-eTrbkaS7fgOhO&s=10" alt="Peisaj din natură cu pădure">
+            <img src="https://visit.chisinau.md/wp-content/uploads/2021/09/DJI_0026bb-1-1.jpg" alt="Clădiri dintr-un oraș modern">
+            <img src="https://crovillas.com/_ipx/w_1280&f_jpeg/blog/waterfalls.jpg" alt="Cascadă în natură">
+            <img src="https://i.roamcdn.net/prop/imo/gallery-main-900w-watermark/Ud7bzTYQu_pQzH5-2ShKrQ/-_1q4ZkIc9wdwVg-eTo7gqKOoVg16AwT2fXYIUgUKnl6ahUCwA/_1I8pjhoYGFoYmhpYmAA/3577ce58-4b90-4b91-b401-2eef2e9349a3.jpg" alt="Birou în oraș">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_gphh8QgURaQ8PxK8YAbSviPPgy2SBxlZpEzPku2sSSiQSuHFruyoaEgA&s=10" alt="Munți și natură sălbatică">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQk8vOUNA70i05X3yX79JpR1P3RKEq5Tf5ymYuWXikumAoNTd1noFE3aROP&s=10" alt="Arhitectură din oraș">
+        </div>
+    </div>
+</body>
+</html>

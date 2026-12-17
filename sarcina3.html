@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>3. Listă Produse</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #f8f9fa; margin: 0; display: flex; min-height: 100vh; }
+        #sidebar { width: 220px; background: #1e293b; color: white; padding: 20px; flex-shrink: 0; }
+        #sidebar h3 { margin-top: 0; color: #38bdf8; border-bottom: 1px solid #334155; padding-bottom: 10px; }
+        #sidebar p { margin: 8px 0; }
+        #sidebar a { color: #cbd5e1; text-decoration: none; display: block; padding: 6px 10px; border-radius: 4px; }
+        #sidebar a:hover { background: #334155; color: white; }
+
+        .continut { flex: 1; padding: 30px; }
+        .container-produse { display: flex; justify-content: space-between; gap: 20px; max-width: 1100px; margin: 0 auto; flex-wrap: wrap; }
+        .card-produs { background: white; border: 1px solid #ddd; border-radius: 8px; padding: 15px; width: 22%; min-width: 200px; box-sizing: border-box; text-align: center; transition: 0.3s; }
+        .card-produs:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.12); border-color: #007bff; }
+        .card-produs img { width: 100%; height: 150px; object-fit: cover; border-radius: 4px; }
+        .pret { font-size: 1.2em; font-weight: bold; color: #28a745; }
+    </style>
+</head>
+<body>
+    <div id="sidebar">
+        <h3>Navigare Curs</h3>
+        <p><a href="sarcina1.html">1. Pagina personală</a></p>
+        <p><a href="sarcina2.html">2. Structură semantică</a></p>
+        <p><a href="sarcina3.html">3. Listă produse</a></p>
+        <p><a href="sarcina4.html">4. Tabel stilizat</a></p>
+        <p><a href="sarcina5.html">5. Formular contact</a></p>
+        <p><a href="sarcina6.html">6. Articol tipografic</a></p>
+        <p><a href="sarcina7.html">7. Galerie Grid</a></p>
+        <p><a href="sarcina8.html">8. Meniu interactiv</a></p>
+        <p><a href="sarcina9.html">9. Pagină responsive</a></p>
+        <p><a href="index.html">10. Proiect Final</a></p>
+    </div>
+
+    <div class="continut">
+        <div class="container-produse">
+            <div class="card-produs">
+                <img src="https://www.apple.com/newsroom/images/product/mac/standard/Apple_MacBook-Pro_14-16-inch_10182021_big.jpg.large.jpg" alt="Laptop">
+                <h3>Laptop Pro</h3>
+                <p>Performanță ridicată pentru sarcini zilnice.</p>
+                <p class="pret">4.500 LEI</p>
+            </div>
+            <div class="card-produs">
+                <img src="https://cdn-ultra.esempla.com/storage/webp/e8248ff6-ec0c-48af-aa6c-47f4d53f2198.webp" alt="Ultrabook">
+                <h3>Ultrabook Air</h3>
+                <p>Ușor, subțire și autonomie de 15 ore.</p>
+                <p class="pret">5.200 LEI</p>
+            </div>
+            <div class="card-produs">
+                <img src="https://enter.online/storage/product/2025/06/84184/conversions/enter-apple-iphone-x3-preview-webp.webp" alt="Telefon">
+                <h3>Smartphone X</h3>
+                <p>Cameră foto profesională și ecran OLED.</p>
+                <p class="pret">3.100 LEI</p>
+            </div>
+            <div class="card-produs">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5HTMSX9bFRPtg0jJgdo0zC6FSY2Qktk_6aFF8WiyhmOtuUPVdwqtVeeE&s=10" alt="Aparat Foto">
+                <h3>Cameră Retro</h3>
+                <p>Design clasic cu senzor digital modern.</p>
+                <p class="pret">2.800 LEI</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
